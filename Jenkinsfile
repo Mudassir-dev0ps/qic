@@ -1,22 +1,22 @@
-pipeline {
-    agent any
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Azure App Service Demo</title>
+</head>
 
-    stages {
-        stage('Build') {
-            steps {
-                echo 'Application build succesful'
-                echo 'Started by SCM change'
-            }
-        }
-        stage('Test') {
-            steps {
-                echo 'Application test succesful'
-            }
-        }
-        stage('Deploy') {
-            steps {
-                echo 'Application deployment succesful'
-            }
-        }
-    }
-}
+<body style="background-color:lightblue;
+             text-align:center;
+             font-family:Arial;">
+
+    <h1>Welcome to Azure App Service</h1>
+
+    <h2>My First Website Using GitHub</h2>
+
+    <p>This website is deployed from GitHub.</p>
+
+    <p>Hosted on Microsoft Azure App Service</p>
+
+    <h3>Application Version: 1.0</h3>
+
+</body>
+</html>
